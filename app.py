@@ -112,7 +112,7 @@ with onglets[1]:
             for nom, r in res.items()
         }
     ).T
-    st.dataframe(tableau, use_container_width=True)
+    st.dataframe(tableau, width="stretch")
 
     st.write("**Effet de k sur le k-NN (validation croisée)**")
     cv = res["k-NN"]["gs"].cv_results_
