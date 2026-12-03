@@ -11,4 +11,4 @@ streamlit run app.py
 ```
 
 ## Déploiement
-Application déployée sur Streamlit Community Cloud : <colle ici ton lien .streamlit.app>
+Application déployée sur Streamlit Community Cloud : https://tp-classification-wine-ctd45zpwfya3wgfxwycsuy.streamlit.app/
